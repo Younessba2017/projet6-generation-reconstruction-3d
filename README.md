@@ -2,7 +2,7 @@
 
 Projet d'IA générative visuelle.
 
-**Équipe :** Youness Bacha, El Mahdi Zahdal, Jamal Zarqane
+**Équipe :** Youness Bachar, El Mahdi Zahdal, Jamal Zarqane
 
 ## Objectif
 
