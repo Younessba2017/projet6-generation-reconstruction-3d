@@ -1,0 +1,7 @@
+# Sous-ensemble de ModelNet10 utilisé pour la génération 3D
+categories: [chair, sofa, table]
+n_points: 2048            # points par objet
+max_train_per_class: 600  # limite pour rester entre 500 et 2000 objets
+val_ratio: 0.1            # part du train gardée pour la validation
+seed: 42
+output: data/processed/modelnet10_2048.npz

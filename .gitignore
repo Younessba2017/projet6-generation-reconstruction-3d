@@ -1,0 +1,23 @@
+# Données et modèles lourds
+data/raw/
+data/processed/
+*.zip
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.ply
+*.splat
+outputs/
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Système
+.DS_Store
+Thumbs.db
